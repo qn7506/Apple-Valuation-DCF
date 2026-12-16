@@ -4,7 +4,7 @@ Personal finance project valuing Apple Inc. from its FY25–FY26 consolidated fi
 
 ## What's inside
 
-- `FY26_Consolidated_Statements-caf44ee5.xlsx` — the valuation workbook:
+- `FY26_Consolidated_Statements.xlsx` — the valuation workbook:
   - **BS / P&L** — consolidated balance sheet and income statement, FY25–FY26
   - **Ratios** — liquidity, leverage, profitability, and efficiency ratios
   - **DCF** — 5-year segment-level revenue forecast (iPhone, Mac, iPad, Wearables, Services), free cash flow, WACC build-up, and a live WACC / terminal-growth sensitivity table
